@@ -1,0 +1,12 @@
+{
+  "master": "business-api",
+  "commit": "0346d3a0402d259b22bdb34f3ef7562c6356082a",
+  "copies": {
+    "vendor/sho/contract.abap": "src/zif_bus_sho_reader.intf.abap",
+    "vendor/sho/memory.abap": "src/zcl_bus_sho_memory.clas.abap"
+  },
+  "rename": {
+    "zabaputil_if_sho_reader": "zif_bus_sho_reader",
+    "zabaputil_cl_sho_memory": "zcl_bus_sho_memory"
+  }
+}
